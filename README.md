@@ -143,7 +143,7 @@
   <a href="https://instagram.com/soumik.2029">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
-  <a href="https://www.threads.net/coder-dragon">
+  <a href="https://threads.net/coder-dragon">
   <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" />
 </a>
 </p>
