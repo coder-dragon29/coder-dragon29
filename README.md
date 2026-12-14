@@ -44,41 +44,26 @@
 </p>
 
 ---
+## 📊 GitHub Statistics
 
-<!-- ================= TECH STACK ================= -->
-
-## 🛠️ Tech Stack & Tools
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,html,css,javascript" />
+<p align="center">
+  <img height="165"
+       src="https://github-readme-stats.vercel.app/api?username=coder-dragon29&show_icons=true&theme=default&hide_border=true&include_all_commits=true"
+       alt="GitHub Statistics"/>
+  <img height="165"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=coder-dragon29&layout=compact&theme=default&hide_border=true"
+       alt="Top Languages"/>
 </p>
 
-### AI / ML & Data Science
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
+<p align="center">
+  <img width="90%"
+       src="https://github-readme-streak-stats.herokuapp.com/?user=coder-dragon29&theme=default&hide_border=true"
+       alt="GitHub Streak"/>
 </p>
 
-### Development Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
-</p>
 
-### Libraries & Technologies
 
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn
-- Tesseract OCR
-- NLP
-- Large Language Models (LLMs)
-- Ollama
-
----
 
 <!-- ================= PROJECTS ================= -->
 
@@ -137,22 +122,40 @@
 
 <!-- ================= GITHUB STATS ================= -->
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165"
-       src="https://github-readme-stats.vercel.app/api?username=coder-dragon29&show_icons=true&theme=default&hide_border=true&include_all_commits=true"
-       alt="GitHub Statistics"/>
-  <img height="165"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=coder-dragon29&layout=compact&theme=default&hide_border=true"
-       alt="Top Languages"/>
+
+---
+## 🛠️ Tech Stack & Tools
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,html,css,javascript" />
 </p>
 
-<p align="center">
-  <img width="90%"
-       src="https://github-readme-streak-stats.herokuapp.com/?user=coder-dragon29&theme=default&hide_border=true"
-       alt="GitHub Streak"/>
+### AI / ML & Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
 </p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+</p>
+
+
+### Libraries & Technologies
+
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Tesseract OCR
+- NLP
+- Large Language Models (LLMs)
+- Ollama
 
 ---
 
