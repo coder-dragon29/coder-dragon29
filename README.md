@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Soumik+Ghosh&textBg=false&fontAlign=50&fontAlignY=40&rotate=0&strokeWidth=0&desc=AI%2FML+Developer+and+AI+Researcher&descSize=33&descAlign=50&descAlignY=57"
+    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Soumik+Ghosh&textBg=false&fontAlign=50&fontAlignY=40&rotate=0&strokeWidth=0&desc=AI%2FML+Developer+and+Researcher&descSize=33&descAlign=50&descAlignY=57"
     width="100%"
   />
 </p>
